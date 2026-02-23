@@ -28,6 +28,7 @@
 
 ## Webhooks
 
+- [Spiderhash](https://spiderhash.io/) - Webhook inspection and debugging tool for capturing, replaying, and analyzing webhook payloads.
 - [verify-feature-status](https://github.com/CompSciLauren/awesome-webhooks/blob/master/verify-feature-status.js) - Verify whether a certain feature is present in a specific file.
 
 ## Written Guides
